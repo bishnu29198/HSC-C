@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    
+    int F,M,K,R;
+    F=200;
+    M=F*3+50;
+    K=50;
+    R=1000-F-M-K;
+    printf("%d",R);
+    return 0;
+}
